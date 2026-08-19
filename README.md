@@ -1,3 +1,5 @@
+
+
 <h1 align="center">Welcome to microcosmos 👋</h1>
 <p>
   <a href="https://www.npmjs.com/package/microcosmos" target="_blank">
@@ -20,7 +22,7 @@
 ## 👊 功能
 
 - Html-loader
-- Dynamaic-css
+- Dynamic-css
 - Js-sandbox
 - Lifecycle
 - Parent-Child Communication
